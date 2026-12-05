@@ -1,0 +1,9 @@
+For the inventory system to work 
+every object you want to pick up needs to have a tag named after what the item is
+As well as an image object tagged with the same tag
+
+All items need to be prefabs
+
+All images need to be buttons with destroy me on click 
+
+The inventory needs a grid layout group 

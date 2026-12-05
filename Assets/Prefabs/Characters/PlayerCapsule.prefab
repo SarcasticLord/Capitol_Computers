@@ -177,9 +177,8 @@ GameObject:
   - component: {fileID: 8420447848467802541}
   - component: {fileID: 8784038733276363321}
   - component: {fileID: 703740887833873743}
-  - component: {fileID: -6959011038243919896}
-  - component: {fileID: 7620482254873253184}
   - component: {fileID: 8822388679742615258}
+  - component: {fileID: 5274408170456671511}
   m_Layer: 3
   m_Name: PlayerCapsule
   m_TagString: Player
@@ -370,39 +369,6 @@ CharacterController:
   m_SkinWidth: 0.08
   m_MinMoveDistance: 0.001
   m_Center: {x: 0, y: 0, z: 0}
---- !u!114 &-6959011038243919896
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5793440834577206791}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 304c852727eabd742ab4f08562511bc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
-  health: 0
-  maxHealth: 100
-  loseTextObject: {fileID: 0}
-  player: {fileID: 8420447848467802541}
-  slider: {fileID: 0}
---- !u!114 &7620482254873253184
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 5793440834577206791}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e7f308eb254e1b24f9719d7d3c57aeed, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Throwing
-  throwableObjects: []
-  throwPoint: {fileID: 6991025548653623230}
-  throwForce: 15
-  despawnTime: 10
 --- !u!114 &8822388679742615258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -418,6 +384,31 @@ MonoBehaviour:
   playerCamera: {fileID: 0}
   player: {fileID: 8420447848467802541}
   BoxSnap: {fileID: 2942765189943624755}
+--- !u!114 &5274408170456671511
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5793440834577206791}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e7f308eb254e1b24f9719d7d3c57aeed, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  throwableObjects:
+  - {fileID: 6529156925104096133, guid: 011a26343fb80e34e9acbe1f08bfd961, type: 3}
+  - {fileID: 7539077849885851267, guid: 16aa436f82e20fd45acf75243329e5b4, type: 3}
+  - {fileID: 4236805201096642583, guid: 6deb06bec8fb9f0409464c4c3f05fdbf, type: 3}
+  - {fileID: 2513803001383100837, guid: 6206e14e5aede20489d3070ada8cb5c3, type: 3}
+  - {fileID: 2513803001383100837, guid: 6206e14e5aede20489d3070ada8cb5c3, type: 3}
+  - {fileID: 4998561352862632955, guid: c8dea4762922015439aa5d0350810876, type: 3}
+  - {fileID: 4998561352862632955, guid: 4798412faaa220c4d8e7482bd8b5e117, type: 3}
+  - {fileID: 4998561352862632955, guid: 802b6b9ffdec5574ca21ab62f84c5c51, type: 3}
+  - {fileID: 4998561352862632955, guid: 499f2c49a82828c4fb78b122816dbc08, type: 3}
+  throwPoint: {fileID: 0}
+  throwForce: 10
+  despawnTime: 10
 --- !u!1 &7106043955249536710
 GameObject:
   m_ObjectHideFlags: 0

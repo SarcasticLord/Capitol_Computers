@@ -68730,6 +68730,10 @@ PrefabInstance:
       propertyPath: loseTextObject
       value: 
       objectReference: {fileID: 5098501308888540985}
+    - target: {fileID: 703740887833873743, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1635398246310125708, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
       propertyPath: m_LocalPosition.x
       value: 374.32
@@ -68778,9 +68782,17 @@ PrefabInstance:
       propertyPath: m_Camera
       value: 
       objectReference: {fileID: 2076380273}
+    - target: {fileID: 5274408170456671511, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+      propertyPath: throwPoint
+      value: 
+      objectReference: {fileID: 740679993}
     - target: {fileID: 5793440834577206791, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
       propertyPath: m_Name
       value: PlayerCapsule
+      objectReference: {fileID: 0}
+    - target: {fileID: 5793440834577206791, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+      propertyPath: m_Layer
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 7620482254873253184, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
       propertyPath: throwableObjects.Array.size
@@ -175845,6 +175857,11 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!4 &740679993 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 6991025548653623230, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+  m_PrefabInstance: {fileID: 302535338}
+  m_PrefabAsset: {fileID: 0}
 --- !u!4 &741180959 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: -8679921383154817045, guid: 4f7a197490bc59d4694850a01778edfb, type: 3}
@@ -351543,6 +351560,17 @@ Mesh:
       - serializedVersion: 1
         m_IndexStart: 0
         m_IndexCount: 0
+--- !u!114 &1141082303 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 8420447848467802541, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+  m_PrefabInstance: {fileID: 302535338}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1a8d5324c4ace9f45851dbfe1eabb051, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementScript
 --- !u!43 &1142212166
 Mesh:
   m_ObjectHideFlags: 0
@@ -676587,7 +676615,7 @@ MonoBehaviour:
   health: 0
   maxHealth: 10
   loseTextObject: {fileID: 5098501308888540985}
-  player: {fileID: 0}
+  player: {fileID: 1141082303}
   slider: {fileID: 371699958845398981}
 --- !u!224 &4054204179715083718
 RectTransform:

@@ -8,13 +8,13 @@ public static class FilePaths
 {
     static string GetGameFolder()
     {
-#if UNITY_STANDALONE_OSX
+        #if UNITY_STANDALONE_OSX
         // dataPath is Game.app/Contents, so go up twice to land beside the .app
         return Directory.GetParent(Directory.GetParent(Application.dataPath).FullName).FullName;
-#else
+        #else
         // Windows/Linux: dataPath is Game_Data, parent is the folder with the exe
         return Directory.GetParent(Application.dataPath).FullName;
-#endif
+        #endif
     }
 
     public static string GetCapitolFolder()
@@ -44,13 +44,13 @@ public static class FilePaths
 
         try
         {
-#if UNITY_STANDALONE_WIN
+            #if UNITY_STANDALONE_WIN
             Process.Start("explorer.exe", "\"" + folder + "\"");
-#elif UNITY_STANDALONE_OSX
+            #elif UNITY_STANDALONE_OSX
             Process.Start("open", "\"" + folder + "\"");
-#else
+            #else
             Process.Start("xdg-open", "\"" + folder + "\"");
-#endif
+            #endif
         }
         catch (Exception e)
         {

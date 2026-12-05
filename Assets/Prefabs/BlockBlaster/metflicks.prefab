@@ -101,7 +101,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   health: 100
   movementSpeed: 4
-  player: {fileID: 5793440834577206791, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+  player: {fileID: 0}
   playerHealth: {fileID: 0}
 --- !u!65 &6035607864787132096
 BoxCollider:

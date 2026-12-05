@@ -68722,14 +68722,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: -6959011038243919896, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
-      propertyPath: slider
-      value: 
-      objectReference: {fileID: 371699958845398981}
-    - target: {fileID: -6959011038243919896, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
-      propertyPath: loseTextObject
-      value: 
-      objectReference: {fileID: 5098501308888540985}
     - target: {fileID: 703740887833873743, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
       propertyPath: m_Enabled
       value: 1
@@ -68845,7 +68837,10 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 5793440834577206791, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1338407333}
   m_SourcePrefab: {fileID: 100100000, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
 --- !u!43 &302828107
 Mesh:
@@ -351565,7 +351560,7 @@ MonoBehaviour:
   m_CorrespondingSourceObject: {fileID: 8420447848467802541, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
   m_PrefabInstance: {fileID: 302535338}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
+  m_GameObject: {fileID: 1338407323}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 1a8d5324c4ace9f45851dbfe1eabb051, type: 3}
@@ -399495,6 +399490,28 @@ Transform:
   m_Children: []
   m_Father: {fileID: 83156746}
   m_LocalEulerAnglesHint: {x: 0, y: 90, z: 0}
+--- !u!1 &1338407323 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 5793440834577206791, guid: ec02e4d0ef8843c40b5c73445c5a3bb5, type: 3}
+  m_PrefabInstance: {fileID: 302535338}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1338407333
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1338407323}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 304c852727eabd742ab4f08562511bc5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerHealth
+  health: 0
+  maxHealth: 100
+  loseTextObject: {fileID: 5098501308888540985}
+  player: {fileID: 1141082303}
+  slider: {fileID: 371699958845398981}
 --- !u!1 &1338942750
 GameObject:
   m_ObjectHideFlags: 0
@@ -672647,9 +672664,9 @@ MonoBehaviour:
   m_HandleRect: {fileID: 0}
   m_Direction: 0
   m_MinValue: 0
-  m_MaxValue: 20
+  m_MaxValue: 10
   m_WholeNumbers: 0
-  m_Value: 20
+  m_Value: 10
   m_OnValueChanged:
     m_PersistentCalls:
       m_Calls: []
@@ -676607,7 +676624,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 6563577351773883770}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 304c852727eabd742ab4f08562511bc5, type: 3}
   m_Name: 

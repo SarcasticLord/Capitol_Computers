@@ -45,7 +45,6 @@ public class TVSwitcher : MonoBehaviour
     {
         if(isBroken == false)
         {
-            GameController.instance.IncreaseViewerRetention(GameController.ViewerRetentionCategories.VANDALISM, 0.1f);
             GetComponent<AudioSource>().Play();
         }
         isBroken = true;

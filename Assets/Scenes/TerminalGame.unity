@@ -658,7 +658,6 @@ GameObject:
   - component: {fileID: 203809788}
   - component: {fileID: 203809791}
   - component: {fileID: 203809790}
-  - component: {fileID: 203809789}
   m_Layer: 5
   m_Name: topbar
   m_TagString: Untagged
@@ -689,18 +688,6 @@ RectTransform:
   m_AnchoredPosition: {x: -2.4327, y: -23.830704}
   m_SizeDelta: {x: 604.1797, y: 17.936798}
   m_Pivot: {x: 0.5, y: 0.5}
---- !u!114 &203809789
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 203809787}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 08e452a93072ea34581f8c671423739b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DragandDrop
 --- !u!114 &203809790
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -714,7 +701,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0.5176471, a: 1}
+  m_Color: {r: 0.17254902, g: 0.42352942, b: 0.50980395, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -2721,6 +2708,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: StartMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 8091872546958382994, guid: ed0193051f5af4083ba95cc46a9ca22b, type: 3}
+      propertyPath: m_Color.b
+      value: 0.50980395
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091872546958382994, guid: ed0193051f5af4083ba95cc46a9ca22b, type: 3}
+      propertyPath: m_Color.g
+      value: 0.42352942
+      objectReference: {fileID: 0}
+    - target: {fileID: 8091872546958382994, guid: ed0193051f5af4083ba95cc46a9ca22b, type: 3}
+      propertyPath: m_Color.r
+      value: 0.17254902
+      objectReference: {fileID: 0}
     - target: {fileID: 8374254805715439987, guid: ed0193051f5af4083ba95cc46a9ca22b, type: 3}
       propertyPath: m_AnchorMax.x
       value: 0
@@ -3039,6 +3038,7 @@ GameObject:
   - component: {fileID: 878572702}
   - component: {fileID: 878572701}
   - component: {fileID: 878572700}
+  - component: {fileID: 878572703}
   m_Layer: 5
   m_Name: TerminalCommands window
   m_TagString: Untagged
@@ -3110,6 +3110,18 @@ RectTransform:
   m_AnchoredPosition: {x: 396, y: -85}
   m_SizeDelta: {x: 1067.7351, y: 552.4404}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &878572703
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 878572699}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08e452a93072ea34581f8c671423739b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DragandDrop
 --- !u!1 &935891032
 GameObject:
   m_ObjectHideFlags: 0
@@ -6711,7 +6723,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0.5176471, a: 1}
+  m_Color: {r: 0.17254902, g: 0.42352942, b: 0.50980395, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1

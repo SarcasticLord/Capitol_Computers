@@ -18,7 +18,7 @@ EditorBuildSettings:
     path: Assets/Scenes/Games/BlockblasterMain.unity
     guid: 1645e448ee4b9bc49affa83e33a478ca
   - enabled: 1
-    path: Assets/Scenes/Games/rollamaze.unity
+    path: Assets/Scenes/Games/rollagoose.unity
     guid: e981adb4eb8f81a4bb8dde1c1e162be9
   - enabled: 1
     path: Assets/Scenes/Games/TerminalGame.unity

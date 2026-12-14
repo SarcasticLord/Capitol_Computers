@@ -32,8 +32,8 @@ public class GameStoreScene : MonoBehaviour
 
     public void StartGoose() // START ROLL A MAZE
     {
-        SaveState.lastScene = "RollaMaze";
-        SceneManager.LoadScene("rollamaze");
+        SaveState.lastScene = "Rollagoose";
+        SceneManager.LoadScene("rollagoose");
     }
 
     

@@ -8,6 +8,8 @@ public class PlayerHealth : MonoBehaviour
     public GameObject loseTextObject;
     public PlayerController player;
 
+    private bool isDead = false;
+
     void Start()
     {
         player = FindObjectOfType<PlayerController>();
@@ -25,9 +27,11 @@ public class PlayerHealth : MonoBehaviour
         slider.value = health;
         if (health <= 0)
         {
-            
+            isDead = true;
             loseTextObject.SetActive(true);
-            PlayerController.instance.Invoke("Die", 3f);
+
+            player.Invoke("Die", .5f);
+            
         }
         
     }

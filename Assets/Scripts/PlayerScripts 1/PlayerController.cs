@@ -350,17 +350,13 @@ public class PlayerController : MonoBehaviour
 // player death and destory player death and destory player death and destory player death and destory player death and destory player death and destory player death and destory 
 
 
-    void OnDestroy() // when the player is killed restart the scene
+    public void Die() // this should be the thing that restarts the scene and stops the timer 
     {
-        Invoke("Die", 2f);
-    }
+        //if(SaveState.lastScene == "Blockblaster")
 
-
-    void Die() // this should be the thing that restarts the scene and stops the timer 
-    {
         BBGameManager.instance.DecreaseLives();
         Debug.Log("lives: " + BBGameManager.instance.GetLives());
-        SceneManager.LoadScene(1);
+        
         BBGameManager.instance.ResetScores();
 
         if (ObjectiveUI.instance.timer != null)
@@ -368,13 +364,11 @@ public class PlayerController : MonoBehaviour
             ObjectiveUI.instance.timer.StopTimer();
         }
 
-        Destroy (gameObject); // destorys the player, player controller does the rest
-
         if (BBGameManager.instance.lives <= 0)
         {
             SceneManagerScript.instance.ToTitle();
             BBGameManager.instance.ResetGame();
         }
-            
+        SceneManager.LoadScene("Death");    
     }
 }

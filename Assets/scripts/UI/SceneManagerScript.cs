@@ -134,6 +134,12 @@ public class SceneManagerScript : MonoBehaviour
         SceneManager.LoadScene("CriticalError");
     }
 
+    public void Death() // critical error debug
+    {
+        SaveState.lastScene = "Death";
+        SceneManager.LoadScene("Death");
+    }
+
     public void OpenLinkedin()
     {
         Application.OpenURL("https://www.linkedin.com/in/jackhigh/");

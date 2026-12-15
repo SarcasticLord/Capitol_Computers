@@ -128,13 +128,19 @@ public class SceneManagerScript : MonoBehaviour
         SceneManager.LoadScene("MailGame");
     }
 
+        public void OpenProcessMonitor() // opens mail Minigame 
+    {
+        SaveState.lastScene = "ProcessMonitor";
+        SceneManager.LoadScene("ProcessMonitor");
+    }
+
     public void CriticalError() // critical error debug
     {
         SaveState.lastScene = "CritError";
         SceneManager.LoadScene("CriticalError");
     }
 
-    public void Death() // critical error debug
+    public void Death() // player death / timer ran out
     {
         SaveState.lastScene = "Death";
         SceneManager.LoadScene("Death");

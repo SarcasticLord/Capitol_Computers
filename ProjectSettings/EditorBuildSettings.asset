@@ -41,6 +41,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/UI/CriticalError.unity
     guid: 0a05db506000340db95007d079e21bb6
+  - enabled: 1
+    path: Assets/Scenes/Games/ProcessMonitor.unity
+    guid: 59657afbba9114e979e655f92c414666
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
   m_UseUCBPForAssetBundles: 0

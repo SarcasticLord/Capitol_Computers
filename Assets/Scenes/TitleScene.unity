@@ -1146,7 +1146,7 @@ RectTransform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 455620832}
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalRotation: {x: -0, y: -0, z: 0.0004882635, w: 0.9999999}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -1154,7 +1154,7 @@ RectTransform:
   - {fileID: 948627885}
   - {fileID: 1324652366}
   m_Father: {fileID: 1204028615}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0.056}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 59.009888, y: -433.94525}
@@ -3026,6 +3026,7 @@ MonoBehaviour:
   directions: {fileID: 0}
   flashingText:
   - {fileID: 1414690493}
+  exitConf: {fileID: 0}
   clickAnywhere: {fileID: 0}
 --- !u!4 &1482889697
 Transform:

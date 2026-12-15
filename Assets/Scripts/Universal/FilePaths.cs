@@ -63,10 +63,10 @@ public static class FilePaths
     public static IEnumerator CorruptStage(string fileName)
     {
         string[] stages = {
-            "hello?",
-            "hello? is anyone there",
-            "the shelves are not empty",
-            "you can't delete me from here"
+            "message0",
+            "message1",
+            "message2",
+            "message3"
         };
 
         foreach (string stage in stages)

@@ -9826,17 +9826,6 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 475583619}
   m_CullTransparentMesh: 1
---- !u!114 &486430167 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 1115866116721135495, guid: ed0193051f5af4083ba95cc46a9ca22b, type: 3}
-  m_PrefabInstance: {fileID: 1546945944723903807}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: f4688fdb7df04437aeb418b961361dc5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!1 &493529435
 GameObject:
   m_ObjectHideFlags: 0
@@ -15051,12 +15040,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 31eef5a965d7043b8b440edd7b00d2e6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameSettings
-  masterAudio: {fileID: 0}
-  masterSlider: {fileID: 0}
-  announcerSlider: {fileID: 0}
-  flashSlider: {fileID: 0}
-  SenseSlider: {fileID: 0}
-  playerCamera: {fileID: 0}
 --- !u!1 &775230442
 GameObject:
   m_ObjectHideFlags: 0
@@ -36881,6 +36864,7 @@ MonoBehaviour:
   - {fileID: 1875622059}
   directions: {fileID: 0}
   flashingText: []
+  exitConf: {fileID: 0}
   clickAnywhere: {fileID: 0}
 --- !u!114 &1749481079
 MonoBehaviour:
@@ -36923,7 +36907,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::ClockTimer
   timerText: {fileID: 1665352556}
   dateText: {fileID: 1694343277}
-  machineText: {fileID: 486430167}
+  machineText: {fileID: 0}
   osText: {fileID: 2008971236}
   textFields:
   - {fileID: 1155892426}

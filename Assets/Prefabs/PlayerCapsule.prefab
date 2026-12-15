@@ -127,8 +127,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerCameraScript
   _player: {fileID: 5793440834577206791}
-  lookAction: {fileID: -5630151704836100654, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
-  moveAction: {fileID: -1680190386980627800, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
+  lookAction: {fileID: -5630151704836100654, guid: 70c517c188a6b49b6988d5dcd41e3ceb, type: 3}
+  moveAction: {fileID: -1680190386980627800, guid: 70c517c188a6b49b6988d5dcd41e3ceb, type: 3}
   headBobIntensity: 1
   sensitivity: 1
 --- !u!1 &4388532810484667374
@@ -298,8 +298,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1a8d5324c4ace9f45851dbfe1eabb051, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerMovementScript
-  jumpAction: {fileID: -2099379676528639254, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
-  slideAction: {fileID: 7040659881675835329, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
+  jumpAction: {fileID: -2099379676528639254, guid: 70c517c188a6b49b6988d5dcd41e3ceb, type: 3}
+  slideAction: {fileID: 7040659881675835329, guid: 70c517c188a6b49b6988d5dcd41e3ceb, type: 3}
   playerSpeed: 15
   playerCrouchSpeed: 5
   playerSlideSpeed: 25.5
@@ -326,7 +326,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 62899f850307741f2a39c98a8b639597, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Unity.InputSystem::UnityEngine.InputSystem.PlayerInput
-  m_Actions: {fileID: -944628639613478452, guid: 6055c109ca094264eb94c4fc10bcb837, type: 3}
+  m_Actions: {fileID: -944628639613478452, guid: 70c517c188a6b49b6988d5dcd41e3ceb, type: 3}
   m_NotificationBehavior: 0
   m_UIInputModule: {fileID: 0}
   m_DeviceLostEvent:
@@ -406,7 +406,7 @@ MonoBehaviour:
   - {fileID: 4998561352862632955, guid: 4798412faaa220c4d8e7482bd8b5e117, type: 3}
   - {fileID: 4998561352862632955, guid: 802b6b9ffdec5574ca21ab62f84c5c51, type: 3}
   - {fileID: 4998561352862632955, guid: 499f2c49a82828c4fb78b122816dbc08, type: 3}
-  throwPoint: {fileID: 0}
+  throwPoint: {fileID: 6991025548653623230}
   throwForce: 10
   despawnTime: 10
 --- !u!1 &7106043955249536710

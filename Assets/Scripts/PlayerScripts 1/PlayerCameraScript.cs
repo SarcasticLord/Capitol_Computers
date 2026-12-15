@@ -51,6 +51,9 @@ public class PlayerCameraScript : MonoBehaviour
 
     void Update()
     {
+        //Stop camera movement if game is paused
+        if(PauseMenu.isPaused) return;
+
         float lookX = _lookInput.x * sensitivity;
         float lookY = _lookInput.y * sensitivity;
 

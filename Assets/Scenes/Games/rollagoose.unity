@@ -7588,6 +7588,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: pauseMenu
       objectReference: {fileID: 0}
+    - target: {fileID: 4024892945959229557, guid: e3aa8c0912cf149d18317a60cc4e83a6, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 8208399510064537489, guid: e3aa8c0912cf149d18317a60cc4e83a6, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
@@ -20703,8 +20707,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0.5}
   m_AnchorMax: {x: 0, y: 0.5}
-  m_AnchoredPosition: {x: 43.819016, y: 0.000011174001}
-  m_SizeDelta: {x: 364.7525, y: 56.766}
+  m_AnchoredPosition: {x: 65.408806, y: 0.000011174001}
+  m_SizeDelta: {x: 544.7198, y: 56.766}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3632713860979282296
 CanvasRenderer:
@@ -22470,7 +22474,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: /rollagoose/youwon
+  m_text: /rollagoose/process_success
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}
   m_sharedMaterial: {fileID: -699112959996641730, guid: 241c6acceca8b844baad6cbcf60cefc7, type: 2}

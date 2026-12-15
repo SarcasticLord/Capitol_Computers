@@ -2,8 +2,9 @@ using System;
 using TMPro;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.SceneManagement;
 
-public class InGameUIController : MonoBehaviour
+public class PauseMenu : MonoBehaviour
 {
     [SerializeField] private InputActionReference pauseAction;
 
@@ -19,12 +20,16 @@ public class InGameUIController : MonoBehaviour
     {
         pauseAction.action.performed += onPausePressed;
         pauseAction.action.Enable();
+
+        SceneManager.sceneLoaded += OnSceneLoaded;
     }
 
     private void OnDisable()
     {
         pauseAction.action.performed -= onPausePressed;
         pauseAction.action.Disable();
+
+        SceneManager.sceneLoaded -= OnSceneLoaded;
     }
 
     private void Start()
@@ -78,7 +83,19 @@ public class InGameUIController : MonoBehaviour
         int minutes = time.Minutes; 
         int seconds = time.Seconds;
 
-        timerText.text = string.Format("{0:00}:{1:00}:{2:00}", hours, minutes, seconds);
+        //timerText.text = string.Format("{0:00}:{1:00}:{2:00}", hours, minutes, seconds);
+    }
+
+    private void OnSceneLoaded(Scene scene, LoadSceneMode mode)
+    {
+        Time.timeScale = 1f;
+        isPaused = false;
+    }
+
+    public static void ResetPause()
+    {
+        Time.timeScale = 1f;
+        isPaused = false;
     }
 
 }

@@ -1,5 +1,3 @@
-// 
-
 using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
@@ -77,22 +75,10 @@ public class PlayerController : MonoBehaviour
         slideAction.action.canceled -= OnSlidePressed;
     }
 
-
     private void Awake()
     {
         _controller = GetComponent<CharacterController>();
         _coyoteTimer = coyoteTime;
-
-        if (instance == null)
-        {
-            instance = this;
-            DontDestroyOnLoad(gameObject);
-            Debug.Log("dont destroy blockblaster");
-        }
-        else if (instance != this)
-        {
-            Destroy(gameObject);
-        }
     }
 
     void Start()

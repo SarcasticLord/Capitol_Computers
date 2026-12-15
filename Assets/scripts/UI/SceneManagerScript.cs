@@ -12,6 +12,7 @@ public class SceneManagerScript : MonoBehaviour
     public GameObject[] textObjects;
     public GameObject directions;
     public GameObject[] flashingText;
+    public GameObject exitConf;
     
     public static SceneManagerScript instance;
 
@@ -106,6 +107,7 @@ public class SceneManagerScript : MonoBehaviour
 
     public void WindowsOS() // OPENS WINDOWS OS --------------------------------------------------------------------
     {
+        PauseMenu.ResetPause();
         SceneManager.LoadScene("CapitolWindows");
     }
 
@@ -147,6 +149,16 @@ public class SceneManagerScript : MonoBehaviour
         StartCoroutine(RmText());
     }
 
+    public void OpenExitWindow()
+    {
+        exitConf.SetActive(true);
+    }
+
+    public void CloseExitWindow()
+    {
+        exitConf.SetActive(false);
+    }
+
     // everything that opens and closes the windows have been moved to the window manager
 
     
@@ -175,6 +187,10 @@ public class SceneManagerScript : MonoBehaviour
         Debug.Log("open folder");
         FilePaths.OpenCapitolFolder();
     }
+
+
+
+    
 
     
 }

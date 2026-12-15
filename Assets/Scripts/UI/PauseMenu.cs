@@ -9,7 +9,6 @@ public class InGameUIController : MonoBehaviour
 
     [Header("UI elements")]
     [SerializeField] private GameObject pauseScreen;
-    [SerializeField] private TextMeshProUGUI viewCountText;
     [SerializeField] private TextMeshProUGUI timerText;
 
     public static float gameTime = 0f;
